@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-24T16:50:34.405099+00:00",
+ "generated": "2026-11-29T15:56:33.412094+00:00",
  "season": "2026",
  "weeks": {
   "1": {
@@ -436,24 +436,24 @@
   "week": 12,
   "flagged": [
    {
-    "manager": "Lasse",
-    "player": "Brock Bowers",
-    "pos": "TE",
-    "nfl": "LV",
+    "manager": "Jonas",
+    "player": "Brock Purdy",
+    "pos": "QB",
+    "nfl": "SF",
     "status": "Out"
    },
    {
-    "manager": "Roal",
-    "player": "Jacory Croskey-Merritt",
-    "pos": "RB",
-    "nfl": "WAS",
-    "status": "RES"
+    "manager": "Jonas",
+    "player": "Christian Watson",
+    "pos": "WR",
+    "nfl": "GB",
+    "status": "Out"
    },
    {
-    "manager": "Christian",
-    "player": "Kenneth Walker III",
-    "pos": "RB",
-    "nfl": "KC",
+    "manager": "Jonas",
+    "player": "Colston Loveland",
+    "pos": "TE",
+    "nfl": "CHI",
     "status": "Out"
    }
   ],
