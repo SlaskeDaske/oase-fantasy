@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T22:14:48.496052+00:00",
+ "generated": "2026-12-02T00:54:41.496175+00:00",
  "season": "2026",
  "weeks": {
   "1": {
@@ -430,11 +430,69 @@
     }
    ],
    "hats": []
+  },
+  "12": {
+   "games": [
+    {
+     "m1": "Jesper",
+     "s1": 192.92,
+     "m2": "Christian",
+     "s2": 145.2
+    },
+    {
+     "m1": "Lasse",
+     "s1": 122.04,
+     "m2": "Alexander",
+     "s2": 128.44
+    },
+    {
+     "m1": "Thomas",
+     "s1": 94.6,
+     "m2": "Simon",
+     "s2": 106.62
+    },
+    {
+     "m1": "Tobias",
+     "s1": 159.74,
+     "m2": "Jonas",
+     "s2": 95.3
+    },
+    {
+     "m1": "Roal",
+     "s1": 89.24,
+     "m2": "Kasper",
+     "s2": 115.12
+    }
+   ],
+   "hats": [
+    {
+     "manager": "Jonas",
+     "player": "Brock Purdy",
+     "pos": "QB",
+     "nfl": "SF",
+     "status": "INA",
+     "points": 0
+    }
+   ]
   }
  },
  "live": {
-  "week": 12,
+  "week": 13,
   "flagged": [
+   {
+    "manager": "Jesper",
+    "player": "Tyler Shough",
+    "pos": "QB",
+    "nfl": "NO",
+    "status": "Out"
+   },
+   {
+    "manager": "Roal",
+    "player": "Josh Jacobs",
+    "pos": "RB",
+    "nfl": "GB",
+    "status": "Out"
+   },
    {
     "manager": "Jonas",
     "player": "Brock Purdy",
@@ -454,6 +512,13 @@
     "player": "Colston Loveland",
     "pos": "TE",
     "nfl": "CHI",
+    "status": "Out"
+   },
+   {
+    "manager": "Christian",
+    "player": "Kenneth Walker III",
+    "pos": "RB",
+    "nfl": "KC",
     "status": "Out"
    }
   ],
