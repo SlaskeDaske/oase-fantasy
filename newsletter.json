@@ -1,6 +1,15 @@
 {
   "issues": [
     {
+      "generated": "2026-12-02T04:15:16.211231+00:00",
+      "season": "2026",
+      "previewWeek": 13,
+      "recapWeek": 12,
+      "preview": "Oase NFL Fantasy League bevæger sig ind i uge 13 med en usædvanlig tæt stilling i toppen, hvor Roal trods et nederlag i seneste runde fastholder førstepladsen med en rekord på 8-4. Det mest bemærkelsesværdige opgør i den kommende runde findes dog i bunden af slutspilsfeltet, hvor Jonas møder Kasper. Selvom Jonas aktuelt ligger nummer otte, besidder han en statistisk dominans over Kasper med en historisk indbyrdes rekord på 8-0 siden 2018. Kasper skal således forsøge at bryde en syv år lang pointmæssig tørke mod den tidligere mester for at konsolidere sin nuværende sjetteplads.\n\nRunden præges desuden af to debutanter, der begge kæmper for at fastholde deres placeringer i top fem. Christian, der indtager ligaens andenplads, skal for første gang nogensinde måle sig med Roal i en direkte duel om ligaens førersæde. Samtidig møder Alexander den tidligere vinder Tobias i et opgør uden historisk præcedens. I den anden ende af skalaen står Thomas over for en statistisk tung opgave mod Jesper, der med 192.92 point i uge 12 har demonstreret ligaens højeste topniveau. Den nuværende datastruktur indikerer, at stabilitet bliver afgørende; Christian og Jesper har begge rundet 1600 point for sæsonen, hvilket placerer dem som de mest potente offensiver i et felt, hvor marginalerne mellem slutspil og eliminering er blevet minimale.",
+      "recap": "Efter tolvte spillerunde i Oase NFL Fantasy League tegner der sig et billede af en usædvanlig tæt sæson, hvor debutanterne for alvor har markeret sig. Roal fastholder førstepladsen trods et nederlag til Kasper på 89,24 point, hvilket var ugens laveste score. Roals placering i toppen af tabellen hviler i højere grad på stabilitet end på ligaens højeste pointtotal, da han aktuelt er overgået i point for (PF) af fire andre managere. Ugens mest overbevisende præstation stod den dobbelte mester Jesper for, da han med 192,92 point besejrede Christian i en kamp, hvor Christian med 145,20 point leverede en score, der i de fleste andre runder ville have rakt til en sejr. Dette må betegnes som rundens mest markante bad beat.\n\nNederlaget placerer Christian på en andenplads, tæt forfulgt af Jesper, Lasse og Alexander, der alle står med rekorden 7-5. I bunden af tabellen lider den tidligere mester Thomas under et lavt pointgennemsnit, og efter nederlaget til Simon ser slutspilsmulighederne svære ud. Jonas og Tobias kæmper ligeledes for at holde trit med midterfeltet, efter Tobias trak sig sejrrigt ud af deres indbyrdes opgør med 159,74 point. Det er værd at bemærke, at ligaens mest ensidige historiske statistik står for fald i uge 13, når Jonas forsøger at udbygge sin fejlfrie stime på 8-0 mod Kasper.",
+      "model": "gemini-3-flash-preview"
+    },
+    {
       "generated": "2026-11-24T18:47:06.845724+00:00",
       "season": "2026",
       "previewWeek": 12,
