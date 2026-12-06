@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T00:54:41.496175+00:00",
+ "generated": "2026-12-06T16:02:21.719308+00:00",
  "season": "2026",
  "weeks": {
   "1": {
@@ -478,50 +478,7 @@
  },
  "live": {
   "week": 13,
-  "flagged": [
-   {
-    "manager": "Jesper",
-    "player": "Tyler Shough",
-    "pos": "QB",
-    "nfl": "NO",
-    "status": "Out"
-   },
-   {
-    "manager": "Roal",
-    "player": "Josh Jacobs",
-    "pos": "RB",
-    "nfl": "GB",
-    "status": "Out"
-   },
-   {
-    "manager": "Jonas",
-    "player": "Brock Purdy",
-    "pos": "QB",
-    "nfl": "SF",
-    "status": "Out"
-   },
-   {
-    "manager": "Jonas",
-    "player": "Christian Watson",
-    "pos": "WR",
-    "nfl": "GB",
-    "status": "Out"
-   },
-   {
-    "manager": "Jonas",
-    "player": "Colston Loveland",
-    "pos": "TE",
-    "nfl": "CHI",
-    "status": "Out"
-   },
-   {
-    "manager": "Christian",
-    "player": "Kenneth Walker III",
-    "pos": "RB",
-    "nfl": "KC",
-    "status": "Out"
-   }
-  ],
+  "flagged": [],
   "doubtful": []
  }
 }
