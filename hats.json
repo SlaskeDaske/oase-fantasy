@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T22:27:47.811658+00:00",
+ "generated": "2026-12-08T17:31:54.899801+00:00",
  "season": "2026",
  "weeks": {
   "1": {
@@ -474,11 +474,68 @@
      "points": 0
     }
    ]
+  },
+  "13": {
+   "games": [
+    {
+     "m1": "Jesper",
+     "s1": 145.78,
+     "m2": "Thomas",
+     "s2": 109.9
+    },
+    {
+     "m1": "Lasse",
+     "s1": 88.04,
+     "m2": "Simon",
+     "s2": 94.56
+    },
+    {
+     "m1": "Tobias",
+     "s1": 63.92,
+     "m2": "Alexander",
+     "s2": 135.58
+    },
+    {
+     "m1": "Roal",
+     "s1": 154.7,
+     "m2": "Christian",
+     "s2": 128.36
+    },
+    {
+     "m1": "Jonas",
+     "s1": 107.02,
+     "m2": "Kasper",
+     "s2": 35.76
+    }
+   ],
+   "hats": []
   }
  },
  "live": {
-  "week": 13,
-  "flagged": [],
+  "week": 14,
+  "flagged": [
+   {
+    "manager": "Lasse",
+    "player": "Tee Higgins",
+    "pos": "WR",
+    "nfl": "CIN",
+    "status": "Out"
+   },
+   {
+    "manager": "Lasse",
+    "player": "Brock Bowers",
+    "pos": "TE",
+    "nfl": "LV",
+    "status": "Out"
+   },
+   {
+    "manager": "Lasse",
+    "player": "Bhayshul Tuten",
+    "pos": "RB",
+    "nfl": "JAX",
+    "status": "Out"
+   }
+  ],
   "doubtful": []
  }
 }
