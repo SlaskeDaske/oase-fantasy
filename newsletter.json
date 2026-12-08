@@ -1,6 +1,15 @@
 {
   "issues": [
     {
+      "generated": "2026-12-08T19:26:18.396295+00:00",
+      "season": "2026",
+      "previewWeek": 14,
+      "recapWeek": 13,
+      "preview": "Grundspillet i Oase NFL Fantasy League bevæger sig ind i sin afgørende fase efter uge 13, hvor tabellen fortsat er tæt i midterfeltet. Roal fastholder førstepladsen med en rekord på 9-4 efter en sejr over debutanten Christian, mens Jesper følger tæt efter med ligaens højeste antal point (1747,92). I bunden må den tidligere mester Thomas konstatere, at slutspillet er uden for rækkevidde efter sit tiende nederlag, denne gang til Jesper. Ugens mest bemærkelsesværdige resultat var dog Jonas’ sejr over Kasper, hvor sidstnævnte leverede en historisk lav score på blot 35,76 point, hvilket må betegnes som en statistisk anomali.\n\nI uge 14 rettes fokus mod opgøret mellem Jesper og Lasse. Selvom Jesper aktuelt ligger nummer to, viser den historiske statistik siden 2018 en klar fordel til Lasse, der fører deres indbyrdes regnskab 10-5. Samtidig skal de to debutanter, Alexander og Christian, ud i opgør mod henholdsvis Simon og Jonas, som begge har været med siden ligaens etablering. For Alexander er kampen mod Simon en mulighed for at konsolidere sin top 3-placering i sin første sæson. Den statistiske tendens peger på, at stabiliteten i pointproduktionen bliver afgørende; her står Jesper og Christian stærkest, mens Simon trods sin sjetteplads har ligaens næstlaveste antal scorede point blandt de hold, der aktuelt ligger til en slutspilsplads.",
+      "recap": "Efter 13 spillerunder i Oase NFL Fantasy League tegner der sig et tydeligt billede af ligaens topstrid, selvom tabellen fortsat er tæt. Roal fastholder førstepladsen med en rekord på 9-4 efter en sejr på 154,70-128,36 over debutanten Christian. Sidstnævnte leverede med 128,36 point en solid præstation, der i denne uge ville have rakt til sejr i fire ud af de fem øvrige opgør, men han må notere sig et nederlag som følge af Roals høje produktion. Ugens mest overbevisende resultat stod Jesper dog for, da han med 145,78 point besejrede Thomas og samtidig cementerede sin position som ligaens mest scorende manager med i alt 1747,92 point. \n\nI den modsatte ende af skalaen leverede Kasper rundens svageste indsats med blot 35,76 point i nederlaget til Jonas. Det er en usædvanlig lav score, selv i en historisk kontekst for ligaen. Alexander fortsætter sin stærke debutsæson på tredjepladsen efter en sikker sejr over Tobias, mens Simon trak det længste strå i en pointfattig affære mod Lasse. Stillingen i midterfeltet betyder, at fire hold nu kæmper med rekorder på enten 7-6 eller 6-7, hvilket lægger et betydeligt pres på de kommende matchups i uge 14. Her er det værd at bemærke, at Jesper historisk set har haft det svært mod Lasse med en indbyrdes statistik på 5-10, trods Jespers nuværende status som favorit målt på Points For.",
+      "model": "gemini-3-flash-preview"
+    },
+    {
       "generated": "2026-12-02T04:15:16.211231+00:00",
       "season": "2026",
       "previewWeek": 13,
