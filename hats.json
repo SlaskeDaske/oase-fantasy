@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:31:54.899801+00:00",
+ "generated": "2026-12-13T22:26:48.358268+00:00",
  "season": "2026",
  "weeks": {
   "1": {
@@ -515,24 +515,10 @@
   "week": 14,
   "flagged": [
    {
-    "manager": "Lasse",
-    "player": "Tee Higgins",
-    "pos": "WR",
-    "nfl": "CIN",
-    "status": "Out"
-   },
-   {
-    "manager": "Lasse",
-    "player": "Brock Bowers",
-    "pos": "TE",
-    "nfl": "LV",
-    "status": "Out"
-   },
-   {
-    "manager": "Lasse",
-    "player": "Bhayshul Tuten",
+    "manager": "Christian",
+    "player": "Sione Vaki",
     "pos": "RB",
-    "nfl": "JAX",
+    "nfl": "DET",
     "status": "Out"
    }
   ],
