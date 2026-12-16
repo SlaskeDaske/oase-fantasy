@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T05:51:06.835787+00:00",
+ "generated": "2026-12-16T01:49:05.123407+00:00",
  "season": "2026",
  "weeks": {
   "1": {
@@ -509,16 +509,58 @@
     }
    ],
    "hats": []
+  },
+  "14": {
+   "games": [
+    {
+     "m1": "Jesper",
+     "s1": 119.44,
+     "m2": "Lasse",
+     "s2": 111.98
+    },
+    {
+     "m1": "Thomas",
+     "s1": 108.02,
+     "m2": "Roal",
+     "s2": 116.16
+    },
+    {
+     "m1": "Tobias",
+     "s1": 132.28,
+     "m2": "Kasper",
+     "s2": 89.3
+    },
+    {
+     "m1": "Simon",
+     "s1": 112.78,
+     "m2": "Alexander",
+     "s2": 134.64
+    },
+    {
+     "m1": "Jonas",
+     "s1": 116.38,
+     "m2": "Christian",
+     "s2": 117.78
+    }
+   ],
+   "hats": []
   }
  },
  "live": {
-  "week": 14,
+  "week": 15,
   "flagged": [
    {
-    "manager": "Christian",
-    "player": "Sione Vaki",
+    "manager": "Jesper",
+    "player": "Jahmyr Gibbs",
     "pos": "RB",
     "nfl": "DET",
+    "status": "Out"
+   },
+   {
+    "manager": "Jesper",
+    "player": "D'Andre Swift",
+    "pos": "RB",
+    "nfl": "CHI",
     "status": "Out"
    }
   ],
