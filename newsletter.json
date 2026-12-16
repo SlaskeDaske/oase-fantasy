@@ -1,6 +1,15 @@
 {
   "issues": [
     {
+      "generated": "2026-12-16T02:53:10.305939+00:00",
+      "season": "2026",
+      "previewWeek": 15,
+      "recapWeek": 14,
+      "preview": "Grundspillet i Oase NFL Fantasy League bevæger sig ind i uge 15, hvor tabellen føres an af Roal med en rekord på 10-4. Selvom Roal indtager førstepladsen, peger de underliggende data på Jesper som ligaens statistisk stærkeste manager med 1867,36 point for sæsonen. Netop Jesper står i uge 15 over for Simon i et opgør, der historisk set er præget af en markant ubalance; Jesper fører den indbyrdes statistik 9-3 siden ligaens opstart i 2018. Simons opgave mod den dobbelte mester fremstår derfor statistisk udfordrende, især da Simon aktuelt råder over rækkens næstlaveste antal point.\n\nUgens mest interessante opgør findes i bunden af slutspilsfeltet, hvor Lasse møder Roal. Deres indbyrdes historik er med 8-7 i Roals favør ligaens tætteste, og kampen er afgørende for seedningen i toppen. Samtidig skal de to debutanter, Alexander og Christian, forsøge at konsolidere deres placeringer i top fire mod henholdsvis Kasper og Tobias. Begge debutanter har leveret usædvanligt stabile tal i deres første sæson, og Christian har formået at bringe sig i slutspilsposition trods ligaens højeste antal point imod sig. Det er bemærkelsesværdigt, at de nye managere har formået at navigere i en liga med så mange tidligere mestre. Den nuværende formkurve antyder, at stabiliteten hos Alexander og Christian kan blive udslagsgivende, mens Thomas og Tobias efterhånden må anses for at spille for statistisk oprejsning frem mod næste sæson.",
+      "recap": "Efter 14 spillerunder i Oase NFL Fantasy League tegner der sig et tydeligt billede af toppen, hvor Roal fastholder førstepladsen med en rekord på 10-4 efter en sejr på 116,16–108,02 over Thomas. Selvom Roal fører ligaen, er det den dobbelte mester Jesper, der med 1867,36 point for sæsonen fremstår som feltets statistisk stærkeste hold. Ugens mest overbevisende præstation blev leveret af debutanten Alexander, der med 134,64 point besejrede Simon og dermed cementerede sin tredjeplads i sin første sæson. I den modsatte ende af skalaen noteres Kasper for ugens svageste indsats med en score på blot 89,30 point i nederlaget til Tobias.\n\nRundens mest marginale afgørelse fandt sted i opgøret mellem Christian og Jonas, hvor Christian trak det længste strå med en sejr på 117,78 mod 116,38. Jonas må her konstatere et såkaldt bad beat, da hans score var højere end både vinderen af ligaens førerhold og flere andre sejrsherrer i denne uge, men alligevel resulterede i et nederlag. Resultatet betyder, at Christian som debutant indtager fjerdepladsen, mens de tidligere mestre Lasse og Simon begge kæmper med en 7-7 statistik. Thomas ligger isoleret i bunden med tre sejre og har nu statistisk set udspillet sin rolle i toppen af tabellen.",
+      "model": "gemini-3-flash-preview"
+    },
+    {
       "generated": "2026-12-08T19:26:18.396295+00:00",
       "season": "2026",
       "previewWeek": 14,
