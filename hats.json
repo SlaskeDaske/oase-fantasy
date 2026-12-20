@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:58:15.058850+00:00",
+ "generated": "2026-12-20T19:31:27.036241+00:00",
  "season": "2026",
  "weeks": {
   "1": {
@@ -550,6 +550,13 @@
   "week": 15,
   "flagged": [
    {
+    "manager": "Jesper",
+    "player": "Drake London",
+    "pos": "WR",
+    "nfl": "ATL",
+    "status": "Out"
+   },
+   {
     "manager": "Simon",
     "player": "Mike Evans",
     "pos": "WR",
@@ -561,7 +568,7 @@
     "player": "Trevor Lawrence",
     "pos": "QB",
     "nfl": "JAX",
-    "status": "Out"
+    "status": "INA"
    },
    {
     "manager": "Christian",
