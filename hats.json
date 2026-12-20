@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:49:05.123407+00:00",
+ "generated": "2026-12-20T12:58:15.058850+00:00",
  "season": "2026",
  "weeks": {
   "1": {
@@ -550,17 +550,24 @@
   "week": 15,
   "flagged": [
    {
-    "manager": "Jesper",
-    "player": "Jahmyr Gibbs",
-    "pos": "RB",
-    "nfl": "DET",
+    "manager": "Simon",
+    "player": "Mike Evans",
+    "pos": "WR",
+    "nfl": "SF",
     "status": "Out"
    },
    {
-    "manager": "Jesper",
-    "player": "D'Andre Swift",
+    "manager": "Kasper",
+    "player": "Trevor Lawrence",
+    "pos": "QB",
+    "nfl": "JAX",
+    "status": "Out"
+   },
+   {
+    "manager": "Christian",
+    "player": "Zach Charbonnet",
     "pos": "RB",
-    "nfl": "CHI",
+    "nfl": "SEA",
     "status": "Out"
    }
   ],
