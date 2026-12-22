@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:31:27.036241+00:00",
+ "generated": "2026-12-22T13:19:41.195905+00:00",
  "season": "2026",
  "weeks": {
   "1": {
@@ -544,16 +544,68 @@
     }
    ],
    "hats": []
+  },
+  "15": {
+   "games": [
+    {
+     "m1": "Lasse",
+     "s1": 126.08,
+     "m2": "Christian",
+     "s2": 139.04
+    },
+    {
+     "m1": "Thomas",
+     "s1": 82.7,
+     "m2": "Jonas",
+     "s2": 127.78
+    },
+    {
+     "m1": "Tobias",
+     "s1": 140.2,
+     "m2": "Kasper",
+     "s2": 77.6
+    },
+    {
+     "m1": "Simon",
+     "s1": 99.0,
+     "m2": "Alexander",
+     "s2": 119.24
+    }
+   ],
+   "hats": [
+    {
+     "manager": "Kasper",
+     "player": "Trevor Lawrence",
+     "pos": "QB",
+     "nfl": "JAX",
+     "status": "INA",
+     "points": 0
+    }
+   ]
   }
  },
  "live": {
-  "week": 15,
+  "week": 16,
   "flagged": [
    {
     "manager": "Jesper",
     "player": "Drake London",
     "pos": "WR",
     "nfl": "ATL",
+    "status": "Out"
+   },
+   {
+    "manager": "Jesper",
+    "player": "Carnell Tate",
+    "pos": "WR",
+    "nfl": "TEN",
+    "status": "Out"
+   },
+   {
+    "manager": "Thomas",
+    "player": "Amon-Ra St. Brown",
+    "pos": "WR",
+    "nfl": "DET",
     "status": "Out"
    },
    {
@@ -564,11 +616,18 @@
     "status": "Out"
    },
    {
+    "manager": "Jonas",
+    "player": "Drew Stevens",
+    "pos": "K",
+    "nfl": "WAS",
+    "status": "IR"
+   },
+   {
     "manager": "Kasper",
     "player": "Trevor Lawrence",
     "pos": "QB",
     "nfl": "JAX",
-    "status": "INA"
+    "status": "Out"
    },
    {
     "manager": "Christian",
