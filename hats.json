@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T13:19:41.195905+00:00",
+ "generated": "2026-12-27T14:07:18.387976+00:00",
  "season": "2026",
  "weeks": {
   "1": {
@@ -588,53 +588,11 @@
   "week": 16,
   "flagged": [
    {
-    "manager": "Jesper",
-    "player": "Drake London",
-    "pos": "WR",
-    "nfl": "ATL",
-    "status": "Out"
-   },
-   {
-    "manager": "Jesper",
-    "player": "Carnell Tate",
-    "pos": "WR",
-    "nfl": "TEN",
-    "status": "Out"
-   },
-   {
-    "manager": "Thomas",
-    "player": "Amon-Ra St. Brown",
-    "pos": "WR",
-    "nfl": "DET",
-    "status": "Out"
-   },
-   {
-    "manager": "Simon",
-    "player": "Mike Evans",
-    "pos": "WR",
-    "nfl": "SF",
-    "status": "Out"
-   },
-   {
     "manager": "Jonas",
     "player": "Drew Stevens",
     "pos": "K",
     "nfl": "WAS",
     "status": "IR"
-   },
-   {
-    "manager": "Kasper",
-    "player": "Trevor Lawrence",
-    "pos": "QB",
-    "nfl": "JAX",
-    "status": "Out"
-   },
-   {
-    "manager": "Christian",
-    "player": "Zach Charbonnet",
-    "pos": "RB",
-    "nfl": "SEA",
-    "status": "Out"
    }
   ],
   "doubtful": []
