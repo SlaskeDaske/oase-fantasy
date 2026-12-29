@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T19:57:23.752661+00:00",
+ "generated": "2026-12-29T14:23:54.953255+00:00",
  "season": "2026",
  "weeks": {
   "1": {
@@ -582,11 +582,60 @@
      "points": 0
     }
    ]
+  },
+  "16": {
+   "games": [
+    {
+     "m1": "Jesper",
+     "s1": 132.64,
+     "m2": "Alexander",
+     "s2": 111.94
+    },
+    {
+     "m1": "Lasse",
+     "s1": 108.58,
+     "m2": "Simon",
+     "s2": 125.2
+    },
+    {
+     "m1": "Thomas",
+     "s1": 105.54,
+     "m2": "Kasper",
+     "s2": 77.54
+    },
+    {
+     "m1": "Tobias",
+     "s1": 143.68,
+     "m2": "Jonas",
+     "s2": 87.0
+    },
+    {
+     "m1": "Roal",
+     "s1": 113.6,
+     "m2": "Christian",
+     "s2": 82.9
+    }
+   ],
+   "hats": []
   }
  },
  "live": {
-  "week": 16,
+  "week": 17,
   "flagged": [
+   {
+    "manager": "Jesper",
+    "player": "Carnell Tate",
+    "pos": "WR",
+    "nfl": "TEN",
+    "status": "Out"
+   },
+   {
+    "manager": "Jesper",
+    "player": "Drake London",
+    "pos": "WR",
+    "nfl": "ATL",
+    "status": "Out"
+   },
    {
     "manager": "Jonas",
     "player": "Drew Stevens",
