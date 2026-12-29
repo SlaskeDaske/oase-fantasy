@@ -1,6 +1,15 @@
 {
   "issues": [
     {
+      "generated": "2026-12-29T15:42:27.931293+00:00",
+      "season": "2026",
+      "previewWeek": 17,
+      "recapWeek": 16,
+      "preview": "Med grundspillets afslutning i sigte tegner uge 17 sig til at blive definerende for slutspilspladserne i Oase NFL Fantasy League. Roal fastholder sin førsteplads med en statistik på 10-4 efter sejren over Christian, men de mest interessante bevægelser findes i subtoppen. Ugens mest bemærkelsesværdige opgør står mellem den dobbelte mester Jesper og debutanten Alexander. Begge managere står noteret for 9-5, og Jesper indtager aktuelt andenpladsen som ligaens mest scorende hold med 1867,36 point. Alexander har i sin første sæson i ligaen vist en usædvanlig stabilitet, men han kommer fra et nederlag til netop Jesper i uge 16, hvor marginalerne var 132,64 mod 111,94. Historisk set har veteranerne i ligaen, herunder tidligere mestre som Jonas og Tobias, haft svært ved at omsætte erfaring til point i denne sæson, hvilket efterlader et usædvanligt stort rum til de to debutanter, Alexander og Christian. Christian befinder sig trods et negativt forhold mellem scorede og indkasserede point på en fjerdeplads, hvilket vidner om en vis statistisk overpræstation i de tætte opgør. Den analytiske vurdering må være, at Jesper er favorit til at konsolidere sin position i toppen grundet sit høje scoringsgennemsnit, mens Alexander skal bevise, at hans foreløbige succes ikke blot var en begynderheldig stime i de indledende uger.",
+      "recap": "Uge 16 i Oase NFL Fantasy League har medført væsentlige forskydninger i tabellen, hvor Roal cementerer sin førsteplads efter en sejr på 113,60 mod 82,90 over debutanten Christian. Selvom Roal fører ligaen med en rekord på 10-4, er det bemærkelsesværdigt, at han har færre point scoret (PF) end både Jesper og Christian. Ugens mest overbevisende præstation blev leveret af Tobias, der med 143,68 point besejrede Jonas. Denne score var rundens højeste, men Tobias befinder sig fortsat i den nedre halvdel af tabellen på en niendeplads grundet en svær sæson med 1799,58 point imod sig.\n\nI den modsatte ende af skalaen noteres Kasper for ugens laveste score med blot 77,54 point i nederlaget til Thomas. Det er en sjælden statistisk forekomst, at en manager vinder en kamp med 105,54 point, som Thomas gjorde, men det understreger Kaspers offensive udfordringer i denne runde. Der var ingen deciderede bad beats i uge 16, da ingen af de tabende managere formåede at bryde 112-pointgrænsen. Jesper vandt det vigtige topopgør mod Alexander med 132,64 mod 111,94, hvilket sender den dobbelte mester op på andenpladsen. Simon og Lasse ligger nu begge 7-7 efter Simons sejr, hvilket holder spændingen ved lige i midterfeltet før de afgørende runder. Det må konstateres, at debutanterne Alexander og Christian har stabiliseret sig i slutspilsfeltet trods ugens nederlag.",
+      "model": "gemini-3-flash-preview"
+    },
+    {
       "generated": "2026-12-22T14:53:26.868601+00:00",
       "season": "2026",
       "previewWeek": 16,
